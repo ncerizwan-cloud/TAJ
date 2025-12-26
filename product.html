@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>  
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #333;
+        }
+        
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+        
+        .product-box {
+            background-color: white;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            padding: 20px;
+            text-align: center;
+        }
+        
+        .product-image {
+            width: 150px;
+            height: 150px;
+            background-color: #e0e0e0;
+            margin: 0 auto 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 5px;
+        }
+        
+        .product-title {
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: #333;
+        }
+        
+        .product-price {
+            font-size: 16px;
+            color: #666;
+            margin-bottom: 15px;
+        }
+        
+        .buy-button {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 3px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+        
+       
+        @media (max-width: 768px) {
+            .products-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .products-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Our Products</h1>
+        
+        <div class="products-grid">
+            <!-- Product 1 -->
+            <div class="product-box">
+                <div class="product-image">
+                    <img src="biriyani.jpg" width="200" height="150">
+                </div>
+                <h3 class="product-title">veg BIRIYANI</h3>
+                <p class="product-price">₹700</p>
+                
+            </div>
+            
+            <!-- Product 2 -->
+            <div class="product-box">
+                <div class="product-image">
+                                        <img src="tikka biryani.jpg" width="200" height="150">
+                </div>
+                <h3 class="product-title">chickan biryani </h3>
+                <p class="product-price">₹700</p>
+                
+            </div>
+            
+            <!-- Product 3 -->
+            <div class="product-box">
+                <div class="product-image">
+                    <img src="veg.jpg" width="200" height="150">               
+ </div>
+                <h3 class="product-title"> tikka biryani</h3>
+                <p class="product-price">₹700</p>
+                
+            </div>
+            
+            <!-- Product 4 -->
+            <div class="product-box">
+                <div class="product-image">
+              <img src="tandoori.jpg" width="200" height="150">               
+
+                </div>
+                <h3 class="product-title"> tandoori</h3>
+                <p class="product-price">₹1000</p>
+                
+            </div>
+            
+            <!-- Product 5 -->
+            <div class="product-box">
+                <div class="product-image">
+                   
+                   <img src="download (1).jpg" width="200" height="150">               
+
+                
+                </div>
+                <h3 class="product-title"> anda biryani</h3>
+                <p class="product-price">₹800</p>
+                
+            </div>
+            
+            <!-- Product 6 -->
+            <div class="product-box">
+                <div class="product-image">
+                     <img src="images.jpg" width="200" height="150">
+                </div>
+                <h3 class="product-title">tandoori</h3>
+                <p class="product-price">₹850</p>
+                
+            </div>
+        </div>
+    </div>
+</body>
+</html>
